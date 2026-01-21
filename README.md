@@ -36,7 +36,7 @@ The dataset exhibits common challenges found in applied data analysis:
 
 ### Figure: Multiple realizations of a distance-related metric
 
-![Ensemble time-series](figures/fig9.png)
+![Ensemble time-series](fig9.png)
 
 This figure shows an ensemble of time-series generated under identical initial
 conditions. Each black curve represents one realization, while the highlighted
